@@ -63,6 +63,15 @@ export const config = {
     projects: [
         {
             id: 1,
+            title: "Nexus-AI",
+            category: "Next.js (React)",
+            technologies: "React, Node.js, Express.js",
+            image: "images/nexus.jpg",
+            github: "https://github.com/shiva12z/Nexus-AI",
+            description: "Businesses receive customer enquiries across WhatsApp, Instagram, Facebook, LinkedIn, phone calls, websites, and other platforms. Managing conversations manually causes delayed responses, missed leads, inconsistent communication, and poor customer experience. Nexus-AI provides a unified conversational AI system for handling messages and voice calls, collecting data, booking appointments, and answering queries automatically."
+        },
+        {
+            id: 2,
             title: "Amazon ML Challenge",
             category: "AI",
             technologies: "Python, PyTorch, Transformers,xgboost,lightgbm,pandas,numpy",
@@ -71,7 +80,7 @@ export const config = {
             description: "The challenge involves predicting product prices based on various product features including product description and text data, brand information, numerical attributes (volume, weight, dimensions) and items per quantity (IPQ) information."
         },
         {
-            id: 2,
+            id: 3,
             title: "Stock Price Prediction using ML",
             category: "ML",
             technologies: "HTML, CSS, JavaScript, Python, ML",
@@ -80,7 +89,7 @@ export const config = {
             description: "This project is about stock market prediction using machine learning. It uses LSTM model to predict the stock prices based on historical data. It also provides a visualization of the predicted stock prices."
         },
         {
-            id: 3,
+            id: 4,
             title: "Hyper-Personalised-Landing-Page-Recommendation-System",
             category: "ML",
             technologies: "HTML, CSS, JavaScript, Python, ML",
@@ -89,7 +98,7 @@ export const config = {
             description: "This project is about hyper-personalised landing page recommendation system using machine learning. It uses collaborative filtering algorithm to recommend the products based on the user preferences. It also provides a visualization of the recommended products."
         },
         {
-            id: 4,
+            id: 5,
             title: "Emotion Detection in Text",
             category: "ML",
             technologies: "HTML, CSS, JavaScript, Python, ML",
